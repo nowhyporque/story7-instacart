@@ -1,0 +1,141 @@
+method,measure,k,cluster,label,pct
+km,share,2,1,Paper goods,33.56
+km,share,2,0,Fresh vegetables,66.44
+hc,share,2,1,Packaged produce,16.3
+hc,share,2,0,Fresh vegetables,83.7
+km,share,3,1,Personal care,4.53
+km,share,3,0,Fresh vegetables,53.77
+km,share,3,2,Chips & pretzels,41.7
+hc,share,3,1,Personal care,2.01
+hc,share,3,2,Packaged produce,14.29
+hc,share,3,0,Fresh vegetables,83.7
+km,share,4,3,Red wine,1.11
+km,share,4,2,Personal care,4.39
+km,share,4,0,Fresh vegetables,52.75
+km,share,4,1,Chips & pretzels,41.75
+hc,share,4,2,Red wine,2.0
+hc,share,4,1,Personal care,2.01
+hc,share,4,3,Packaged produce,12.29
+hc,share,4,0,Fresh vegetables,83.7
+km,share,5,4,Red wine,1.08
+km,share,5,0,Personal care,3.94
+km,share,5,2,Water & seltzer,15.03
+km,share,5,3,Fresh vegetables,46.9
+km,share,5,1,Instant meals,33.05
+hc,share,5,3,Red wine,2.0
+hc,share,5,2,Personal care,2.01
+hc,share,5,4,Packaged produce,12.29
+hc,share,5,1,Fresh vegetables,34.81
+hc,share,5,0,Frozen breakfast,48.89
+km,share,6,5,Red wine,1.08
+km,share,6,3,Personal care,3.76
+km,share,6,2,Water & seltzer,9.34
+km,share,6,1,Fresh vegetables,27.33
+km,share,6,4,Fresh fruit,32.56
+km,share,6,0,Instant meals,25.93
+hc,share,6,3,Red wine,2.0
+hc,share,6,2,Personal care,2.01
+hc,share,6,4,Packaged produce,6.69
+hc,share,6,5,Trail mix,5.6
+hc,share,6,1,Fresh vegetables,34.81
+hc,share,6,0,Frozen breakfast,48.89
+km,share,7,6,Red wine,1.06
+km,share,7,5,Packaged produce,6.65
+km,share,7,2,Personal care,3.5
+km,share,7,3,Water & seltzer,8.25
+km,share,7,0,Fresh vegetables,26.67
+km,share,7,4,Instant meals,22.49
+km,share,7,1,Yogurt,31.39
+hc,share,7,3,Red wine,2.0
+hc,share,7,2,Personal care,2.01
+hc,share,7,4,Packaged produce,6.69
+hc,share,7,5,Trail mix,2.49
+hc,share,7,6,Cleaning supplies,3.11
+hc,share,7,1,Fresh vegetables,34.81
+hc,share,7,0,Frozen breakfast,48.89
+km,share,8,6,Red wine,1.03
+km,share,8,3,Personal care,1.39
+km,share,8,5,Packaged produce,6.51
+km,share,8,4,Paper goods,3.95
+km,share,8,2,Soda,7.65
+km,share,8,0,Fresh vegetables,26.34
+km,share,8,7,Instant meals,22.08
+km,share,8,1,Yogurt,31.06
+hc,share,8,4,Red wine,2.0
+hc,share,8,3,Personal care,2.01
+hc,share,8,5,Packaged produce,6.69
+hc,share,8,6,Trail mix,2.49
+hc,share,8,7,Cleaning supplies,3.11
+hc,share,8,2,Canned jarred vegetables,16.41
+hc,share,8,1,Fresh fruit,18.4
+hc,share,8,0,Frozen breakfast,48.89
+km,count,2,1,Lighter half,88.87
+km,count,2,0,Heavier half,11.13
+hc,count,2,0,Lighter half,82.48
+hc,count,2,1,Heavier half,17.52
+km,count,3,0,Light,77.39
+km,count,3,2,Middling,18.55
+km,count,3,1,Heavy,4.06
+hc,count,3,0,Light,82.48
+hc,count,3,2,Middling,14.42
+hc,count,3,1,Heavy,3.1
+km,count,4,2,Very light,76.52
+km,count,4,0,Light,17.65
+km,count,4,3,Heavy,2.28
+km,count,4,1,Very heavy,3.55
+hc,count,4,0,Very light,82.48
+hc,count,4,2,Light,2.24
+hc,count,4,3,Heavy,12.19
+hc,count,4,1,Very heavy,3.1
+km,count,5,0,Very light,67.75
+km,count,5,4,Light,21.7
+km,count,5,2,Middling,2.28
+km,count,5,3,Heavy,6.66
+km,count,5,1,Very heavy,1.61
+hc,count,5,0,Very light,46.59
+hc,count,5,1,Light,35.89
+hc,count,5,3,Middling,2.24
+hc,count,5,4,Heavy,12.19
+hc,count,5,2,Very heavy,3.1
+km,count,6,0,Very light,67.18
+km,count,6,1,Light,21.81
+km,count,6,2,Middling,2.18
+km,count,6,5,Busy,6.53
+km,count,6,3,Heavy,0.75
+km,count,6,4,Very heavy,1.55
+hc,count,6,0,Very light,46.59
+hc,count,6,1,Light,35.89
+hc,count,6,4,Middling,2.24
+hc,count,6,5,Busy,12.19
+hc,count,6,3,Heavy,2.79
+hc,count,6,2,Very heavy,0.31
+km,count,7,2,Very light,67.14
+km,count,7,1,Light,21.64
+km,count,7,5,Lighter mid,0.38
+km,count,7,3,Middling,2.1
+km,count,7,6,Busy,6.49
+km,count,7,0,Heavy,0.73
+km,count,7,4,Very heavy,1.53
+hc,count,7,0,Very light,46.59
+hc,count,7,1,Light,1.23
+hc,count,7,2,Lighter mid,34.66
+hc,count,7,5,Middling,2.24
+hc,count,7,6,Busy,12.19
+hc,count,7,4,Heavy,2.79
+hc,count,7,3,Very heavy,0.31
+km,count,8,3,Very light,65.24
+km,count,8,1,Light,4.54
+km,count,8,6,Lighter mid,20.21
+km,count,8,7,Middling,0.35
+km,count,8,0,Busy,6.56
+km,count,8,4,Heavy,0.79
+km,count,8,2,Very heavy,0.71
+km,count,8,5,Heaviest,1.61
+hc,count,8,0,Very light,46.59
+hc,count,8,1,Light,1.23
+hc,count,8,2,Lighter mid,34.66
+hc,count,8,6,Middling,2.24
+hc,count,8,7,Busy,12.19
+hc,count,8,5,Heavy,1.61
+hc,count,8,3,Very heavy,0.31
+hc,count,8,4,Heaviest,1.18

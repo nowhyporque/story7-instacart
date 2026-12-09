@@ -1,0 +1,15 @@
+key,value
+n_customers,206209.0
+n_orders_total,3421083.0
+n_sample,8000.0
+n_aisles,134.0
+top_fifth_share,59.0
+corr_orders_ipo,0.053
+corr_pc1_basket_share,0.122
+corr_pc1_basket_count,0.972
+ref_silhouette,0.832
+depth_light,8.74
+depth_heavy,10.2
+total_ratio,16.5
+var_share_pc12,4.5
+var_count_pc12,16.2
