@@ -347,7 +347,7 @@ ui <- page_navbar(
         ),
         p(class = "small text-muted mb-0",
           "Built with shiny, bslib, ggplot2, plotly and DT.",
-          "Kevin Velasquez, DATA 608, CUNY SPS, Fall 2026.")
+          "Kevin villa, DATA 608, CUNY SPS, Fall 2026.")
       )
     )
   ),
