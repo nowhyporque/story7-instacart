@@ -1,6 +1,6 @@
 # Data Story 7 — Instacart's Segments Aren't Real. Its Best Customers Are.
 
-Kevin Velasquez · DATA 608, CUNY SPS, Fall 2026
+Kevin villa · DATA 608, CUNY SPS, Fall 2026
 
 A Shiny app that lets the reader test a claim instead of taking it on trust:
 Instacart's customer segments are a decision rather than a discovery, while the
